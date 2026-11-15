@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.22.6"
+    "version": "3.25.0"
   },
   "entries": [
+    {
+      "id": "20261114-204300-ffol",
+      "title": "B U B B L E C A R",
+      "commanders": [
+        "B U B B L E C A R"
+      ],
+      "guild": {
+        "id": "61DB2596-BB96-F111-BB22-1249AB9AC125",
+        "name": "Eternal Battle Gírlfriends",
+        "tag": "EBGf"
+      },
+      "dateStart": "2026-11-15T01:43:00.000Z",
+      "dateEnd": "2026-11-15T02:36:53.338Z",
+      "dateLabel": "11/14/2026, 8:43:00 PM - 11/14/2026, 9:36:53 PM",
+      "url": "https://RivBBC.github.io/Logs/?report=20261114-204300-ffol",
+      "publishedBy": "RivBBC",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 21,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 19,
+        "avgEnemySize": 43
+      }
+    },
     {
       "id": "20261013-212135-p3u2",
       "title": "Super Soaker Star",
