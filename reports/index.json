@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261115-201529-7xwk",
+      "title": "B U B B L E C A R",
+      "commanders": [
+        "B U B B L E C A R"
+      ],
+      "guild": {
+        "id": "61DB2596-BB96-F111-BB22-1249AB9AC125",
+        "name": "Eternal Battle Gírlfriends",
+        "tag": "EBGf"
+      },
+      "dateStart": "2026-11-16T01:15:29.000Z",
+      "dateEnd": "2026-11-16T02:08:24.973Z",
+      "dateLabel": "11/15/2026, 8:15:29 PM - 11/15/2026, 9:08:24 PM",
+      "url": "https://RivBBC.github.io/Logs/?report=20261115-201529-7xwk",
+      "publishedBy": "RivBBC",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 24,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 32,
+        "avgEnemySize": 47
+      }
+    },
+    {
       "id": "20261114-204300-ffol",
       "title": "B U B B L E C A R",
       "commanders": [
