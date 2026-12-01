@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261130-211455-4hsk",
+      "title": "P A N D E R S",
+      "commanders": [
+        "P A N D E R S"
+      ],
+      "guild": {
+        "id": "7CB3FC1C-8A0B-F111-BB0A-0225ACD401EB",
+        "name": "Community Relations",
+        "tag": "AJ"
+      },
+      "dateStart": "2026-12-01T02:14:55.000Z",
+      "dateEnd": "2026-12-01T03:17:56.015Z",
+      "dateLabel": "11/30/2026, 9:14:55 PM - 11/30/2026, 10:17:56 PM",
+      "url": "https://RivBBC.github.io/Logs/?report=20261130-211455-4hsk",
+      "publishedBy": "RivBBC",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 26,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 5,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 23,
+        "avgEnemySize": 40
+      }
+    },
+    {
       "id": "20261115-201529-7xwk",
       "title": "B U B B L E C A R",
       "commanders": [
