@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261201-211255-zsrd",
+      "title": "P A N D E R S",
+      "commanders": [
+        "P A N D E R S"
+      ],
+      "guild": {
+        "id": "235CEB28-D634-E911-81AA-A77AA130EAB8",
+        "name": "Wait Till I Also Get My",
+        "tag": "BLoB"
+      },
+      "dateStart": "2026-12-02T02:12:55.000Z",
+      "dateEnd": "2026-12-02T03:25:17.098Z",
+      "dateLabel": "12/1/2026, 9:12:55 PM - 12/1/2026, 10:25:17 PM",
+      "url": "https://RivBBC.github.io/Logs/?report=20261201-211255-zsrd",
+      "publishedBy": "RivBBC",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 15,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 1,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 33,
+        "avgEnemySize": 35
+      }
+    },
+    {
       "id": "20261201-194637-48e4",
       "title": "Emperor Chopsticks",
       "commanders": [
