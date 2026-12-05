@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.31.0"
   },
   "entries": [
+    {
+      "id": "20261205-090546-c1jj",
+      "title": "Poteriaz Cross",
+      "commanders": [
+        "Poteriaz Cross"
+      ],
+      "guild": {
+        "id": "567D4883-1244-43CC-99CE-6BFA27F172CA",
+        "name": "Bellicose Banana Club",
+        "tag": "Bana"
+      },
+      "dateStart": "2026-12-05T14:05:46.000Z",
+      "dateEnd": "2026-12-05T14:40:15.092Z",
+      "dateLabel": "12/5/2026, 9:05:46 AM - 12/5/2026, 9:40:15 AM",
+      "url": "https://RivBBC.github.io/Logs/?report=20261205-090546-c1jj",
+      "publishedBy": "RivBBC",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 7,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 41,
+        "avgEnemySize": 95
+      }
+    },
     {
       "id": "20261201-211255-zsrd",
       "title": "P A N D E R S",
