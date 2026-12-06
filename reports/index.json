@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.31.0"
+    "version": "3.34.0"
   },
   "entries": [
+    {
+      "id": "20261205-210729-mv30",
+      "title": "Ariah Bloodmoon",
+      "commanders": [
+        "Ariah Bloodmoon"
+      ],
+      "guild": {
+        "id": "48CDB90B-75BE-E811-81AA-BEF9B8C3E82E",
+        "name": "Lionheartz",
+        "tag": "RAWR"
+      },
+      "dateStart": "2026-12-06T02:07:29.000Z",
+      "dateEnd": "2026-12-06T03:03:02.736Z",
+      "dateLabel": "12/5/2026, 9:07:29 PM - 12/5/2026, 10:03:02 PM",
+      "url": "https://RivBBC.github.io/Logs/?report=20261205-210729-mv30",
+      "publishedBy": "RivBBC",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 18,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 34,
+        "avgEnemySize": 55
+      }
+    },
     {
       "id": "20261205-185933-jgey",
       "title": "Emperor Santa Claws",
