@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261205-185933-jgey",
+      "title": "Emperor Santa Claws",
+      "commanders": [
+        "Emperor Santa Claws"
+      ],
+      "guild": {
+        "id": "235CEB28-D634-E911-81AA-A77AA130EAB8",
+        "name": "Wait Till I Also Get My",
+        "tag": "BLoB"
+      },
+      "dateStart": "2026-12-05T23:59:33.000Z",
+      "dateEnd": "2026-12-06T01:35:48.405Z",
+      "dateLabel": "12/5/2026, 6:59:33 PM - 12/5/2026, 8:35:48 PM",
+      "url": "https://RivBBC.github.io/Logs/?report=20261205-185933-jgey",
+      "publishedBy": "RivBBC",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 20,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 4,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 41,
+        "avgEnemySize": 45
+      }
+    },
+    {
       "id": "20261205-090546-c1jj",
       "title": "Poteriaz Cross",
       "commanders": [
