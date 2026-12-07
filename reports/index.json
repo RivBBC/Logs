@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261207-084050-thji",
+      "title": "Poteriaz Kross",
+      "commanders": [
+        "Poteriaz Kross"
+      ],
+      "guild": {
+        "id": "567D4883-1244-43CC-99CE-6BFA27F172CA",
+        "name": "Bellicose Banana Club",
+        "tag": "Bana"
+      },
+      "dateStart": "2026-12-07T13:40:50.000Z",
+      "dateEnd": "2026-12-07T14:36:16.331Z",
+      "dateLabel": "12/7/2026, 8:40:50 AM - 12/7/2026, 9:36:16 AM",
+      "url": "https://RivBBC.github.io/Logs/?report=20261207-084050-thji",
+      "publishedBy": "RivBBC",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 16,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 36,
+        "avgEnemySize": 49
+      }
+    },
+    {
       "id": "20261206-212031-l8ay",
       "title": "P A N D E R S",
       "commanders": [
