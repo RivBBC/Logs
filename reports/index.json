@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261206-212031-l8ay",
+      "title": "P A N D E R S",
+      "commanders": [
+        "P A N D E R S"
+      ],
+      "guild": {
+        "id": "48CDB90B-75BE-E811-81AA-BEF9B8C3E82E",
+        "name": "Lionheartz",
+        "tag": "RAWR"
+      },
+      "dateStart": "2026-12-07T02:20:31.000Z",
+      "dateEnd": "2026-12-07T03:32:14.452Z",
+      "dateLabel": "12/6/2026, 9:20:31 PM - 12/6/2026, 10:32:14 PM",
+      "url": "https://RivBBC.github.io/Logs/?report=20261206-212031-l8ay",
+      "publishedBy": "RivBBC",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 12,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 31,
+        "avgEnemySize": 50
+      }
+    },
+    {
       "id": "20261205-210729-mv30",
       "title": "Ariah Bloodmoon",
       "commanders": [
