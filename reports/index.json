@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261209-081247-ftcv",
+      "title": "Poteriaz Cross",
+      "commanders": [
+        "Poteriaz Cross"
+      ],
+      "guild": {
+        "id": "567D4883-1244-43CC-99CE-6BFA27F172CA",
+        "name": "Bellicose Banana Club",
+        "tag": "Bana"
+      },
+      "dateStart": "2026-12-09T13:12:47.000Z",
+      "dateEnd": "2026-12-09T14:21:28.648Z",
+      "dateLabel": "12/9/2026, 8:12:47 AM - 12/9/2026, 9:21:28 AM",
+      "url": "https://RivBBC.github.io/Logs/?report=20261209-081247-ftcv",
+      "publishedBy": "RivBBC",
+      "summary": {
+        "borderlandsPct": 0.0625,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 15,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 1,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 44,
+        "avgEnemySize": 47
+      }
+    },
+    {
       "id": "20261208-212328-punm",
       "title": "P A N D E R S",
       "commanders": [
