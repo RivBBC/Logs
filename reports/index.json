@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261212-204606-ky5k",
+      "title": "B U B B L E C A R",
+      "commanders": [
+        "B U B B L E C A R"
+      ],
+      "guild": {
+        "id": "61DB2596-BB96-F111-BB22-1249AB9AC125",
+        "name": "Eternal Battle Gírlfriends",
+        "tag": "EBGf"
+      },
+      "dateStart": "2026-12-13T01:46:06.000Z",
+      "dateEnd": "2026-12-13T02:34:43.140Z",
+      "dateLabel": "12/12/2026, 8:46:06 PM - 12/12/2026, 9:34:43 PM",
+      "url": "https://RivBBC.github.io/Logs/?report=20261212-204606-ky5k",
+      "publishedBy": "RivBBC",
+      "summary": {
+        "borderlandsPct": 0.6666666666666666,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 32,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 16,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 18,
+        "avgEnemySize": 53
+      }
+    },
+    {
       "id": "20261209-081247-ftcv",
       "title": "Poteriaz Cross",
       "commanders": [
